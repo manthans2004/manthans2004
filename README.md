@@ -1,4 +1,3 @@
-<!-- HEADER -->
 <h1 align="center">🌟 Hi, I'm <a href="https://github.com/manthans2004">Manthan S</a>!</h1>
 <h3 align="center">Aspiring Software Development Engineer | Blockchain • Web Development</h3>
 
@@ -12,38 +11,30 @@
 ---
 
 ## 🚀 About Me  
-🎓 CS Undergraduate @ **The Oxford College of Engineering (VTU)** | CGPA: 9.39
-🏆 **Best Outgoing Student & Gold Medalist (2019–20)** | Secretary, **CSI – TOCE Chapter**  
-💻 Passionate about **Software Development and Blockchain**  
-🌱 Exploring **AI + Edge Computing in Secure Networks(IDS**  
-
----
+💼 **Associate Product Engineer Intern @ DeltaX** 🎓 CS Undergraduate @ **The Oxford College of Engineering (VTU)** | CGPA: 9.39  
+🏆 **Best Outgoing Student & Gold Medalist (2019–20)** | Ex-Secretary, **CSI – TOCE Chapter** 💻 Passionate about **Software Development and Blockchain**  ---
 
 ## 🛠️ Tech Stack  
 
 <p align="center">
-  <!-- Languages -->
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
   
-  <!-- Web -->
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
 
-  <!-- Databases -->
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 
-  <!-- DevOps -->
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
 
-  <!-- Tools -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
@@ -52,18 +43,13 @@
 
 ## 📂 Featured Projects  
 
-🔹 **[FinTrack – Personal Finance Tracker](#)**  
-*Tech Stack: Node.js, MySQL, JavaScript* | Budget planning, reminders, and financial insights.  
+🔹 **[FinTrack – Personal Finance Tracker](#)** *Tech Stack: Node.js, MySQL, JavaScript* | Budget planning, reminders, and financial insights.  
 
-🔹 **[LegalEase – Voice-based Legal Form Assistant](#)**  
-*Tech Stack: React.js, GOOGLE SPEECH  TO TEXT API, MongoDB* | Multilingual speech-to-legal document platform.  
+🔹 **[LegalEase – Voice-based Legal Form Assistant](#)** *Tech Stack: React.js, GOOGLE SPEECH  TO TEXT API, MongoDB* | Multilingual speech-to-legal document platform.  
 
-🔹 **[Blockchain Transaction Ledger](#)**  
-*Tech Stack: Python, Flask* | Secure immutable ledger with SHA-256 hashing & PoW.  
+🔹 **[Blockchain Transaction Ledger](#)** *Tech Stack: Python, Flask* | Secure immutable ledger with SHA-256 hashing & PoW.  
 
-🔹 **[Project Citadel | Python, Flask, Cryptography](#)**
-
-*Programming: Python, JavaScript, HTML5, CSS3 |Frameworks: Flask, NumPy, Pillow, Bootstrap |Cryptography: Hill Cipher, CBC Mode, S-Box Design, Modular Arithmetic.
+🔹 **[Project Citadel | Python, Flask, Cryptography](#)** *Programming: Python, JavaScript, HTML5, CSS3 | Frameworks: Flask, NumPy, Pillow, Bootstrap | Cryptography: Hill Cipher, CBC Mode, S-Box Design, Modular Arithmetic.*
 
 ---
 
@@ -82,8 +68,7 @@
 
 ## 🏅 Achievements & Leadership  
 - 🥇 **Best Outgoing Student & Gold Medalist** – Mahatma Vidyalaya  
-- 🔹 Secretary, **CSI – TOCE Chapter (2024–2025)**  
-- 🔹 Executive Member, CSI – TOCE (2024)  
+- 🔹 Secretary, **CSI – TOCE Chapter (2024–2025)** - 🔹 Executive Member, CSI – TOCE (2024)  
 
 ---
 
