@@ -4,30 +4,26 @@
 
 📍 Bengaluru | Immediate joiner
 
-Backend developer focused on building clean, scalable APIs and GenAI-powered products. I joined DeltaX as an Associate Product Engineer Intern and converted to a full-time role, working on backend systems with C# and .NET Core.
+Backend developer focused on clean, scalable APIs and GenAI-powered products.
 
-## About Me
+## Experience
 
-- 💼 Backend Developer — DeltaX (intern converted to full-time)
-- 🛠️ Core stack: C# .NET Core, Python, SQL, REST APIs
-- 🤖 Interested in GenAI applications, LLM integrations and developer tooling
-- 📍 Based in Bengaluru — immediate joiner
+- **DeltaX — Associate Product Engineer Intern (Feb–May 2026), converted to full-time (Jun–Aug 2026).** Built backend systems with C# and .NET Core. I have since moved on and am now an immediate joiner based in Bengaluru.
 
 ## Tech Stack
 
 - **Languages:** C#, Python, SQL, JavaScript
-- **Backend:** .NET Core, REST APIs, Flask, Node.js
+- **Backend:** ASP.NET Core / .NET Core, REST APIs, Flask, Node.js
 - **Databases:** MySQL, MongoDB
 - **Tools & Platforms:** Git, GitHub, Docker, Azure DevOps
 
-## Featured Projects
+## Key Projects
 
-- **[TaskFlow](#)** — *Coming soon.* Task management backend with REST APIs.
-- **[DocuMind](#)** — *Coming soon.* GenAI document assistant.
+- **[TaskFlow API](https://github.com/manthans2004/taskflow-api)** — Multi-tenant task management SaaS backend: ASP.NET Core, JWT, audit log, idempotency and Docker.
 - **[Project Citadel](https://github.com/manthans2004/Project-Citadel)** — Modernised Hill Cipher with non-linear diffusion and CBC mode.
 - **[LegalEase](https://github.com/manthans2004/LegalEase-)** — Voice-based legal form assistant converting multilingual speech into structured legal documents.
-- **[Pratham Chikitse 2.0](https://github.com/manthans2004/Pratham-Chikitse-2.0)** — Android app development using GenAI (internship project).
-- **[FinTrack](https://github.com/manthans2004/fintrack-an-expense-tracker-website)** — Personal expense tracker website.
+
+DocuMind, a GenAI document assistant, is coming tomorrow.
 
 ## Connect
 
