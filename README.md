@@ -34,6 +34,7 @@ Built backend systems with C# and .NET Core. Now an immediate joiner based in Be
 - **[Project Citadel](https://github.com/manthans2004/Project-Citadel)** — Modernised Hill Cipher with non-linear diffusion and CBC mode. Live demos: [Web Demo](https://project-citadel-1.onrender.com) · [API Demo](https://project-citadel.onrender.com/)
 - **[TaskFlow API](https://github.com/manthans2004/taskflow-api)** — Multi-tenant task management SaaS backend: ASP.NET Core, JWT, audit log, idempotency and Docker.
 - **[LegalEase](https://github.com/manthans2004/LegalEase-)** — Voice-based legal form assistant converting multilingual speech into structured legal documents.
+- **[Pratham-Chikitse](https://github.com/manthans2004/Pratham-Chikitse-2.0)** — Android first-aid app built with Kotlin. [Drive APK](https://drive.google.com/file/d/1T6KSKW3zlFkChiRK7RBaBLKykFSVuWxt/view?usp=drivesdk)
 
 ## GitHub Activity
 
