@@ -1,10 +1,10 @@
 # Hi, I'm Manthan S
 
-### Software Engineer | Backend & Full-Stack | Python, C#/.NET Core, SQL, REST APIs, GenAI, Android/Kotlin, Docker, Firebase/Supabase
+### Software Engineer | Backend, Full-Stack, Android & GenAI
 
 📍 Bengaluru | Immediate joiner
 
-Software engineer (backend & full-stack) focused on clean, scalable APIs, GenAI-powered products and Android apps.
+Software Engineer who builds across stacks — backend APIs, full-stack web apps, Android apps and GenAI products — with a focus on clean, scalable and reliable software.
 
 ## Experience
 
@@ -12,22 +12,24 @@ Software engineer (backend & full-stack) focused on clean, scalable APIs, GenAI-
 
 ## Tech Stack
 
-- **Languages:** Python, C#, SQL, Kotlin, JavaScript
-- **Backend & Full-Stack:** ASP.NET Core / .NET Core, REST APIs, Flask, Node.js, GenAI
-- **Android:** Android/Kotlin
+- **Languages:** Python, Java, C#, C++, Kotlin, JavaScript, TypeScript, SQL
+- **Backend:** ASP.NET Core / .NET Core, FastAPI, Flask, Node.js, REST APIs, GenAI
+- **Frontend & Mobile:** React, Vue.js, Android/Kotlin
 - **Databases & Platforms:** MySQL, MongoDB, Firebase, Supabase
-- **Tools & Platforms:** Git, GitHub, Docker, Azure DevOps
+- **Tools & Cloud:** Git, GitHub, Docker, Azure DevOps
+
+## Publication
+
+- **[A Secure Intrusion Detection System for MANETs (EAACK – Advanced Version)](https://ieeexplore.ieee.org/document/11414010)** — IEEE publication on secure intrusion detection for mobile ad-hoc networks.
 
 ## Key Projects
 
+- **[Project Citadel](https://github.com/manthans2004/Project-Citadel)** — Modernised Hill Cipher with non-linear diffusion and CBC mode. Live demos: [Web Demo](https://project-citadel-1.onrender.com) · [API Demo](https://project-citadel.onrender.com/)
 - **[TaskFlow API](https://github.com/manthans2004/taskflow-api)** — Multi-tenant task management SaaS backend: ASP.NET Core, JWT, audit log, idempotency and Docker.
-- **[Project Citadel](https://github.com/manthans2004/Project-Citadel)** — Modernised Hill Cipher with non-linear diffusion and CBC mode.
 - **[LegalEase](https://github.com/manthans2004/LegalEase-)** — Voice-based legal form assistant converting multilingual speech into structured legal documents.
-
-DocuMind, a GenAI document assistant, is coming tomorrow.
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/2004manthan-s
 - Portfolio: https://porfolio-kappa-two.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/2004manthan-s
 - Medium: https://medium.com/@manthan_s
