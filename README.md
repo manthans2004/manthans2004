@@ -1,10 +1,10 @@
 # Hi, I'm Manthan S
 
-### Backend Developer | C# .NET Core, Python, SQL, REST APIs, GenAI
+### Software Engineer | Backend & Full-Stack | Python, C#/.NET Core, SQL, REST APIs, GenAI, Android/Kotlin, Docker, Firebase/Supabase
 
 📍 Bengaluru | Immediate joiner
 
-Backend developer focused on clean, scalable APIs and GenAI-powered products.
+Software engineer (backend & full-stack) focused on clean, scalable APIs, GenAI-powered products and Android apps.
 
 ## Experience
 
@@ -12,9 +12,10 @@ Backend developer focused on clean, scalable APIs and GenAI-powered products.
 
 ## Tech Stack
 
-- **Languages:** C#, Python, SQL, JavaScript
-- **Backend:** ASP.NET Core / .NET Core, REST APIs, Flask, Node.js
-- **Databases:** MySQL, MongoDB
+- **Languages:** Python, C#, SQL, Kotlin, JavaScript
+- **Backend & Full-Stack:** ASP.NET Core / .NET Core, REST APIs, Flask, Node.js, GenAI
+- **Android:** Android/Kotlin
+- **Databases & Platforms:** MySQL, MongoDB, Firebase, Supabase
 - **Tools & Platforms:** Git, GitHub, Docker, Azure DevOps
 
 ## Key Projects
